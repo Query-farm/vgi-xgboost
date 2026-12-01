@@ -3,7 +3,9 @@ name: CI
 on:
   push:
     branches: [main]
+    paths-ignore: [README.md]
   pull_request:
+    paths-ignore: [README.md]
   # Allow the publish workflow (docker-publish.yml) to gate on this suite.
   workflow_call: {}
 
