@@ -6,7 +6,7 @@
 # See docker-entrypoint.sh. Deps install from PyPI (vgi-python / vgi-rpc / xgboost
 # are all published) — no vendored checkouts, no pin rewriting.
 # syntax=docker/dockerfile:1
-FROM python:3.14-slim
+FROM python:3.15-slim
 
 # Build metadata, wired from docker/metadata-action outputs in CI.
 ARG VERSION=0.0.0
